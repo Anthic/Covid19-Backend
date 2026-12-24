@@ -3,9 +3,9 @@
   "module": "index.ts",
   "private": true,
   "scripts": {
-    "dev": "node init && tsx watch ./src/server.ts",
-    "build": "node init && tsc --project tsconfig.build.json",
-    "start": "node init && node dist/server.js",
+    "dev": "tsx watch ./src/server.ts",
+    "build": "tsc --project tsconfig.build.json",
+    "start": "node dist/server.js",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "test": "vitest",
